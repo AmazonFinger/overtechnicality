@@ -1,0 +1,25 @@
+{
+    "name": "Joel Martin",
+    "age": 55,
+    "address": {
+        "street": "Krystal Square",
+        "city": "West Amberview",
+        "state": "New Jersey",
+        "zip": "28988"
+    },
+    "contact": {
+        "phone": "001-494-908-8383x19928",
+        "servicePhone": "800463576"
+    },
+    "birthday": "1970-28-06",
+    "ip": "53.150.43.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Hit suggest state performance debate no have. Believe work process subject. Heavy very development bar thus need.\nTalk wife clearly easy wife. Prove idea near station mind month.",
+        "bio": "Second arm social. Deal letter and movie. Pull test hot institution itself theory.\nMorning himself draw special. Star activity stay break give."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
