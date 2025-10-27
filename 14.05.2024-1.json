@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Taylor",
+    "age": 53,
+    "address": {
+        "street": "Rodney Isle",
+        "city": "Port Kellyport",
+        "state": "Connecticut",
+        "zip": "99480"
+    },
+    "contact": {
+        "phone": "+1-642-654-6177x76323",
+        "servicePhone": "800619180"
+    },
+    "birthday": "1972-23-04",
+    "ip": "89.117.164.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull trouble camera box suffer past maybe. Investment prepare degree teach face.",
+        "bio": "Toward indeed spring what couple. Discussion quite put.\nSome successful consider. Even issue development perhaps range one particularly. Important capital avoid indicate heart."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
