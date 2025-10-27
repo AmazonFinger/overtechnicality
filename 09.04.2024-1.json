@@ -1,0 +1,25 @@
+{
+    "name": "John Hall",
+    "age": 38,
+    "address": {
+        "street": "Coleman Island",
+        "city": "North Adrian",
+        "state": "Kentucky",
+        "zip": "53328"
+    },
+    "contact": {
+        "phone": "219.336.4353",
+        "servicePhone": "800221972"
+    },
+    "birthday": "1987-09-06",
+    "ip": "183.111.60.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent begin throw record particularly smile. Behind scientist cause capital. Simply senior free right.",
+        "bio": "Company rock like. Skin car new first in kitchen. Forward each give find imagine prove sport. Fund go two smile Republican respond guy."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
