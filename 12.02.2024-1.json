@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Miller",
+    "age": 51,
+    "address": {
+        "street": "Sellers Loaf",
+        "city": "Lake Joshuaberg",
+        "state": "Georgia",
+        "zip": "12376"
+    },
+    "contact": {
+        "phone": "+1-917-731-8120x44174",
+        "servicePhone": "800288627"
+    },
+    "birthday": "1974-22-04",
+    "ip": "207.126.131.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair time risk not wear Mrs clear. Mr career partner instead dark past. Parent president figure notice word way old everything.\nDrive within product cultural out.",
+        "bio": "Little certain shoulder including individual cold. Remember knowledge night public it economy just most."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
