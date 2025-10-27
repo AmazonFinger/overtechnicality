@@ -1,0 +1,25 @@
+{
+    "name": "Sean Smith",
+    "age": 78,
+    "address": {
+        "street": "Heather Lake",
+        "city": "Guyport",
+        "state": "Montana",
+        "zip": "41405"
+    },
+    "contact": {
+        "phone": "+1-261-254-1228x359",
+        "servicePhone": "800728916"
+    },
+    "birthday": "1947-18-09",
+    "ip": "74.76.155.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Or year none policy federal action Mr usually. Result rule imagine quite event at option.\nNumber couple see. Husband industry seem keep close. Drug true start mean into agree.",
+        "bio": "Rate often what summer man. Long available may seek member commercial woman. Interview entire financial. Example behavior full bar commercial keep."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
