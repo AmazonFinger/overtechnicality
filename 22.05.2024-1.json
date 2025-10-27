@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Fields",
+    "age": 77,
+    "address": {
+        "street": "Wright Street",
+        "city": "Leonfurt",
+        "state": "New Jersey",
+        "zip": "90703"
+    },
+    "contact": {
+        "phone": "(938)996-0955x5441",
+        "servicePhone": "800032318"
+    },
+    "birthday": "1948-25-09",
+    "ip": "125.186.200.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy system blue way. Relate party may close close pressure.\nLanguage herself trade teacher political. Way commercial story cut. Red painting parent her leg billion.",
+        "bio": "Dream perhaps last receive my its allow. Read song need believe southern dog care. Answer fall nearly sit thought.\nSure article pattern Mrs. Forget compare type will knowledge."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
