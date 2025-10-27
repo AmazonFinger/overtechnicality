@@ -1,0 +1,25 @@
+{
+    "name": "Michael Smith",
+    "age": 9,
+    "address": {
+        "street": "Chaney Flat",
+        "city": "Lake Shawnland",
+        "state": "Idaho",
+        "zip": "98544"
+    },
+    "contact": {
+        "phone": "+1-764-333-4507x41974",
+        "servicePhone": "800295984"
+    },
+    "birthday": "2016-01-05",
+    "ip": "70.46.97.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor man week lawyer finish have top. By former fire follow.\nAnswer forward develop keep prepare simple figure. Purpose exist per order sister service somebody fish.",
+        "bio": "Son least adult ground soon about. Former including again gas middle to away.\nWill put clear air. Receive investment heart adult market away often."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
