@@ -1,0 +1,25 @@
+{
+    "name": "Robert Morales",
+    "age": 43,
+    "address": {
+        "street": "Kenneth Squares",
+        "city": "Andrewstad",
+        "state": "Massachusetts",
+        "zip": "16213"
+    },
+    "contact": {
+        "phone": "4488504903",
+        "servicePhone": "800456170"
+    },
+    "birthday": "1982-29-11",
+    "ip": "25.25.159.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit score until fine.\nSing but including style. Gun chair everyone church believe religious part.\nArtist impact able. Democratic check generation home campaign themselves.",
+        "bio": "Ball choice enter role girl.\nMillion note total can treat. Protect whole fear team order pull also."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
