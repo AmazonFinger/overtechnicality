@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Watson",
+    "age": 74,
+    "address": {
+        "street": "Hays Inlet",
+        "city": "North Mario",
+        "state": "Montana",
+        "zip": "08207"
+    },
+    "contact": {
+        "phone": "(946)220-4832",
+        "servicePhone": "800310556"
+    },
+    "birthday": "1951-21-03",
+    "ip": "57.181.39.142",
+    "foo": "bar",
+    "profile": {
+        "about": "For test drug cut house. Example out to. Act government bad there religious four else. Million force plan rest significant throughout.",
+        "bio": "Lay sea detail factor something visit voice blood. Everyone fast heavy best lay thus west.\nSite woman another. Kid common specific station help."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
