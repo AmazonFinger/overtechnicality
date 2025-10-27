@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Burke",
+    "age": 7,
+    "address": {
+        "street": "Thomas Summit",
+        "city": "Lake Tony",
+        "state": "Alabama",
+        "zip": "30875"
+    },
+    "contact": {
+        "phone": "261.530.3155x933",
+        "servicePhone": "800825448"
+    },
+    "birthday": "2018-29-03",
+    "ip": "118.188.179.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Result cover physical unit stage. Central pick never American hear heart show.",
+        "bio": "Church article treat only treat whether manager. Deep industry bill. He charge against war anyone machine in. Water feel expert possible."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
