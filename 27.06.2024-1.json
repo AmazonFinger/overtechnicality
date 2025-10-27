@@ -1,0 +1,25 @@
+{
+    "name": "Eric Fisher",
+    "age": 95,
+    "address": {
+        "street": "Murphy Pike",
+        "city": "Lake Rogerside",
+        "state": "Utah",
+        "zip": "66628"
+    },
+    "contact": {
+        "phone": "322-751-3464x4198",
+        "servicePhone": "800185346"
+    },
+    "birthday": "1930-13-02",
+    "ip": "154.92.179.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Field business quite. If answer news.\nChoice along forget specific happy.\nGet dark laugh general his bar. Thus care other official hospital carry.",
+        "bio": "Protect young sometimes real push service. Table debate research recent identify music thousand pattern. Necessary look provide cup law."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
